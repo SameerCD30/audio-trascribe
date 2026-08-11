@@ -1,4 +1,4 @@
-package com.audio_trascribe;
+package com.audio_transcribe;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

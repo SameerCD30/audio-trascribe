@@ -1,4 +1,4 @@
-package com.audio_trascribe;
+package com.audio_transcribe;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
